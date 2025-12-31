@@ -1,8 +1,11 @@
 {
-  "name": "kanban-mcp",
+  "name": "@iflow-mcp/eyalzh-kanban-mcp",
   "version": "1.0.0",
   "description": "An MCP server for persisting LLM workflow states as kanban boards",
   "main": "dist/server.js",
+  "bin": {
+    "kanban-mcp": "dist/server.js"
+  },
   "scripts": {
     "build": "tsc",
     "start": "node dist/server.js",
